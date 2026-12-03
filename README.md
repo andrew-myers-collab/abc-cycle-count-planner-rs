@@ -1,5 +1,7 @@
 # abc-cycle-count-planner-rs
 
+[![ci](https://github.com/andrew-myers-collab/abc-cycle-count-planner-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/abc-cycle-count-planner-rs/actions/workflows/ci.yml)
+
 A Rust port of the Python project `abc-cycle-count-planner`. Cycle counting works best when valuable items are counted often and items that keep showing stock differences are counted even more often. This tool classifies items A, B, or C by annual value, raises the count frequency of items that have reconciliation findings, and builds a day-by-day count schedule within a daily capacity. It reads the `findings.csv` format of the sibling `inventory-reconciler` project. The tool never decides a count result. It only proposes which items to count and when.
 
 ## Quick start
