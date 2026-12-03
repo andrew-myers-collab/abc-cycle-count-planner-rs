@@ -1,0 +1,5 @@
+classify
+--items
+golden/inputs/items.csv
+--format
+csv

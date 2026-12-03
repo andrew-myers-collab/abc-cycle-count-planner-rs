@@ -1,0 +1,6 @@
+rank,item,warehouse,annual_value,cum_share,class
+1,DEMO-2001,W1,2400.00,0.9630,A
+2,DEMO-2008,W1,60.00,0.9871,C
+3,DEMO-2005,W1,31.25,0.9996,C
+4,DEMO-2007,W2,1.01,1.0000,C
+5,DEMO-2004,W2,0.00,1.0000,C

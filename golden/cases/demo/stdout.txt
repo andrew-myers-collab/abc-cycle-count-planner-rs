@@ -1,0 +1,30 @@
+A 10 items 80.4% of value
+B 15 items 14.8% of value
+C 35 items 4.9% of value
+
+Uplifted items:
+DEMO-1005/W1: class B, score 3, freq 4 -> 8, interval 45 days
+DEMO-1011/W1: class B, score 4, freq 4 -> 16, interval 22 days
+DEMO-1017/W1: class A, score 4, freq 12 -> 48, interval 7 days
+DEMO-1028/W2: class C, score 2, freq 1 -> 2, interval 182 days
+DEMO-1031/W2: class B, score 4, freq 4 -> 16, interval 22 days
+DEMO-1037/W2: class B, score 2, freq 4 -> 8, interval 45 days
+DEMO-1042/W2: class C, score 5, freq 1 -> 4, interval 91 days
+DEMO-1053/W1: class C, score 2, freq 1 -> 2, interval 182 days
+DEMO-1055/W1: class A, score 1, freq 12 -> 24, interval 15 days
+DEMO-1059/W1: class A, score 3, freq 12 -> 24, interval 15 days
+
+First 10 schedule rows:
+date        item       warehouse  class  freq  priority_reason
+2026-03-02  DEMO-1021  W2         A      12    overdue 39d
+2026-03-02  DEMO-1022  W2         B      4     class B
+2026-03-02  DEMO-1045  W1         C      1     overdue 36d
+2026-03-02  DEMO-1046  W1         B      4     overdue 11d
+2026-03-02  DEMO-1049  W1         C      1     class C
+2026-03-03  DEMO-1055  W1         A      24    uplift x2 (score 1)
+2026-03-09  DEMO-1011  W1         B      16    overdue 1d
+2026-03-09  DEMO-1017  W1         A      48    overdue 1d
+2026-03-09  DEMO-1056  W1         A      12    overdue 2d
+2026-03-10  DEMO-1012  W1         A      12    class A
+
+Scheduled 46 counts over 8 weeks; backlog at end: 2

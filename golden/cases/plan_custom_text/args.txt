@@ -1,0 +1,9 @@
+plan
+--items
+golden/inputs/items.csv
+--findings
+golden/inputs/findings_run1.csv
+--freq
+A=24,B=6,C=2
+--max-freq
+24

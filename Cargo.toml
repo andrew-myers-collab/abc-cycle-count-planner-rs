@@ -1,0 +1,18 @@
+[package]
+name = "abc-cycle-count-planner-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "ABC classification and cycle count planning (Rust port of abc-cycle-count-planner)"
+publish = false
+autobins = false
+
+[lib]
+name = "cycleplan"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cycleplan-cli"
+path = "src/main.rs"
+
+[dependencies]

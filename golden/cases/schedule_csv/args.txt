@@ -1,0 +1,14 @@
+schedule
+--items
+golden/inputs/items.csv
+--findings
+golden/inputs/findings_run1.csv
+golden/inputs/findings_run2.csv
+--start
+2026-03-02
+--weeks
+8
+--capacity
+6
+--format
+csv

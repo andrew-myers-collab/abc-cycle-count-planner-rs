@@ -1,0 +1,6 @@
+| date | item | warehouse | class | freq | priority_reason |
+| --- | --- | --- | --- | --- | --- |
+| 2026-03-02 | DEMO-2005 | W1 | C | 2 | overdue 63d |
+| 2026-03-03 | DEMO-2001 | W1 | A | 48 | overdue 50d |
+| 2026-03-10 | DEMO-2001 | W1 | A | 48 | uplift x4 (score 4) |
+| 2026-03-17 | DEMO-2001 | W1 | A | 48 | uplift x4 (score 4) |

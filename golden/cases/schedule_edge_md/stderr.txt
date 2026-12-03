@@ -1,0 +1,12 @@
+ABC001 ERROR: bad annual_units for DEMO-2002/W1 (line 3); item skipped
+ABC001 ERROR: bad last_count_date for DEMO-2003/W2 (line 4); item skipped
+ABC005 ERROR: duplicate key DEMO-2001/W1 (line 7); row ignored
+ABC001 ERROR: bad unit_cost for DEMO-2006/W1 (line 8); item skipped
+ABC002 WARN: annual value is 0 for DEMO-2004/W2; class C
+ABC004 WARN: findings_edge.csv line 3: unknown severity 'critical' for DEMO-2005/W1; weight 1
+ABC003 WARN: findings_edge.csv line 4: DEMO-2999/W1 not in items; ignored
+PLN003 INFO: DEMO-2001/W1 multiplier x4 (score 4); rules: R9
+PLN003 INFO: DEMO-2005/W1 multiplier x2 (score 1); rules: none
+PLN003 INFO: DEMO-2007/W2 multiplier x4 (score 4); rules: R0, R1
+PLN001 WARN: DEMO-2001/W1 overdue at start (due 2026-01-12)
+PLN001 WARN: DEMO-2005/W1 overdue at start (due 2025-12-29)

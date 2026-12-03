@@ -1,0 +1,1 @@
+ABC002 WARN: annual value is 0 for DEMO-1041/W2; class C

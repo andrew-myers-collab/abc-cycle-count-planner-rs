@@ -1,0 +1,5 @@
+classify
+--items
+golden/inputs/items_edge.csv
+--format
+csv

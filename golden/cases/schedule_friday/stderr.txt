@@ -1,0 +1,4 @@
+ABC002 WARN: annual value is 0 for DEMO-1041/W2; class C
+PLN001 WARN: DEMO-1021/W2 overdue at start (due 2026-01-22)
+PLN001 WARN: DEMO-1046/W1 overdue at start (due 2026-02-19)
+PLN001 WARN: DEMO-1045/W1 overdue at start (due 2026-01-25)

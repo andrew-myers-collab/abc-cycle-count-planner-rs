@@ -1,0 +1,13 @@
+schedule
+--items
+golden/inputs/items_edge.csv
+--findings
+golden/inputs/findings_edge.csv
+--start
+2026-03-02
+--weeks
+3
+--capacity
+1
+--format
+md

@@ -1,0 +1,11 @@
+schedule
+--items
+golden/inputs/items.csv
+--start
+2026-03-06
+--weeks
+4
+--capacity
+2
+--format
+csv

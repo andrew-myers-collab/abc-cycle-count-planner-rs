@@ -1,0 +1,5 @@
+plan
+--items
+golden/inputs/items_bad.csv
+--format
+csv

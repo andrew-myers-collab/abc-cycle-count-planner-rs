@@ -1,0 +1,47 @@
+date,item,warehouse,class,freq,priority_reason
+2026-03-02,DEMO-1021,W2,A,12,overdue 39d
+2026-03-02,DEMO-1022,W2,B,4,class B
+2026-03-02,DEMO-1045,W1,C,1,overdue 36d
+2026-03-02,DEMO-1046,W1,B,4,overdue 11d
+2026-03-02,DEMO-1049,W1,C,1,class C
+2026-03-03,DEMO-1055,W1,A,24,uplift x2 (score 1)
+2026-03-09,DEMO-1011,W1,B,16,overdue 1d
+2026-03-09,DEMO-1017,W1,A,48,overdue 1d
+2026-03-09,DEMO-1056,W1,A,12,overdue 2d
+2026-03-10,DEMO-1012,W1,A,12,class A
+2026-03-11,DEMO-1059,W1,A,24,uplift x2 (score 3)
+2026-03-13,DEMO-1005,W1,B,8,uplift x2 (score 3)
+2026-03-13,DEMO-1013,W2,C,1,class C
+2026-03-16,DEMO-1017,W1,A,48,uplift x4 (score 4)
+2026-03-16,DEMO-1030,W1,B,4,class B
+2026-03-16,DEMO-1031,W2,B,16,overdue 2d
+2026-03-17,DEMO-1039,W2,A,12,class A
+2026-03-18,DEMO-1055,W1,A,24,uplift x2 (score 1)
+2026-03-23,DEMO-1017,W1,A,48,uplift x4 (score 4)
+2026-03-23,DEMO-1024,W1,A,12,class A
+2026-03-23,DEMO-1034,W1,A,12,overdue 1d
+2026-03-23,DEMO-1043,W2,C,1,class C
+2026-03-24,DEMO-1009,W1,C,1,class C
+2026-03-26,DEMO-1020,W2,A,12,class A
+2026-03-26,DEMO-1042,W2,C,4,uplift x4 (score 5)
+2026-03-26,DEMO-1059,W1,A,24,uplift x2 (score 3)
+2026-03-30,DEMO-1017,W1,A,48,uplift x4 (score 4)
+2026-03-30,DEMO-1037,W2,B,8,uplift x2 (score 2)
+2026-03-30,DEMO-1050,W2,B,4,overdue 2d
+2026-03-31,DEMO-1011,W1,B,16,uplift x4 (score 4)
+2026-04-01,DEMO-1021,W2,A,12,class A
+2026-04-02,DEMO-1055,W1,A,24,uplift x2 (score 1)
+2026-04-06,DEMO-1017,W1,A,48,uplift x4 (score 4)
+2026-04-07,DEMO-1031,W2,B,16,uplift x4 (score 4)
+2026-04-08,DEMO-1056,W1,A,12,class A
+2026-04-09,DEMO-1012,W1,A,12,class A
+2026-04-10,DEMO-1059,W1,A,24,uplift x2 (score 3)
+2026-04-13,DEMO-1017,W1,A,48,uplift x4 (score 4)
+2026-04-13,DEMO-1035,W2,C,1,overdue 1d
+2026-04-16,DEMO-1039,W2,A,12,class A
+2026-04-17,DEMO-1055,W1,A,24,uplift x2 (score 1)
+2026-04-20,DEMO-1017,W1,A,48,uplift x4 (score 4)
+2026-04-22,DEMO-1011,W1,B,16,uplift x4 (score 4)
+2026-04-22,DEMO-1023,W2,B,4,class B
+2026-04-22,DEMO-1024,W1,A,12,class A
+2026-04-22,DEMO-1034,W1,A,12,class A

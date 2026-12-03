@@ -1,0 +1,7 @@
+rule,name,severity,item,warehouse,lot,status,wms_qty,erp_qty,drift,explained,residual,message
+R9,x, HIGH ,demo-2001,w1,,unexplained,1,2,-1,0,-1,m
+,x,critical,DEMO-2005,W1,,EXPLAINED,1,2,-1,0,-1,m
+R2,x,low,DEMO-2999,W1,,EXPLAINED,1,2,-1,0,-1,m
+R3,x,low,DEMO-2003,W2,,EXPLAINED,1,2,-1,0,-1,m
+R1,x,medium,DEMO-2007,W2,,EXPLAINED
+R0,x,low,DEMO-2007,W2,,UNEXPLAINED,1,2,-1,0,-1,m

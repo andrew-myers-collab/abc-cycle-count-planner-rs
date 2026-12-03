@@ -1,0 +1,2 @@
+ABC005 ERROR: duplicate key DEMO-1001/W2 (line 62); row ignored
+ABC002 WARN: annual value is 0 for DEMO-1041/W2; class C

@@ -1,0 +1,11 @@
+item,warehouse,description,annual_units,unit_cost,last_count_date
+demo-2001 , w1,"Edge, quoted",1e3,2.40,2026-01-05
+DEMO-2002,W1,Bad units,abc,1.00,
+DEMO-2003,W2,Bad date,10,1.00,2026-02-30
+DEMO-2004,W2,Zero value,0,3.00,2025-12-01
+
+DEMO-2005,W1,"Say ""hi""",250,0.125,2025-06-30
+DEMO-2001,W1,Duplicate,5,1,
+DEMO-2006,W1,Negative cost,5,-1,
+DEMO-2007,W2,Half cent,3,0.335,2026-02-27
+DEMO-2008,W1,Plus sign, +40 ,1.5,2026-02-20

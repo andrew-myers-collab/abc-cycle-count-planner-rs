@@ -1,0 +1,10 @@
+ABC002 WARN: annual value is 0 for DEMO-1041/W2; class C
+ABC004 WARN: findings_run1.csv line 10: unknown severity 'critical' for DEMO-1059/W1; weight 1
+ABC003 WARN: findings_run1.csv line 13: DEMO-9999/W1 not in items; ignored
+PLN003 INFO: DEMO-1017/W1 multiplier x4 (score 4); rules: REC002, REC004
+PLN003 INFO: DEMO-1059/W1 multiplier x2 (score 3); rules: REC001, REC005
+PLN003 INFO: DEMO-1037/W2 multiplier x2 (score 1); rules: REC001
+PLN003 INFO: DEMO-1031/W2 multiplier x4 (score 4); rules: REC003
+PLN003 INFO: DEMO-1005/W1 multiplier x2 (score 2); rules: REC001, REC004
+PLN003 INFO: DEMO-1053/W1 multiplier x2 (score 2); rules: REC002
+PLN003 INFO: DEMO-1042/W2 multiplier x4 (score 4); rules: REC001

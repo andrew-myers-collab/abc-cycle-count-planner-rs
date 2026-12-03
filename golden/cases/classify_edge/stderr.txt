@@ -1,0 +1,5 @@
+ABC001 ERROR: bad annual_units for DEMO-2002/W1 (line 3); item skipped
+ABC001 ERROR: bad last_count_date for DEMO-2003/W2 (line 4); item skipped
+ABC005 ERROR: duplicate key DEMO-2001/W1 (line 7); row ignored
+ABC001 ERROR: bad unit_cost for DEMO-2006/W1 (line 8); item skipped
+ABC002 WARN: annual value is 0 for DEMO-2004/W2; class C

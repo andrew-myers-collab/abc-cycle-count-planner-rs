@@ -1,0 +1,8 @@
+plan
+--items
+golden/inputs/items.csv
+--findings
+golden/inputs/findings_run1.csv
+golden/inputs/findings_run2.csv
+--format
+csv
