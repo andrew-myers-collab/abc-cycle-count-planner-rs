@@ -575,7 +575,7 @@ mod tests {
         (0..n).map(|i| (format!("I{:02}", i), "W1", "10", "1", "")).collect()
     }
 
-    fn as_refs(rows: &[(String, &'static str, &'static str, &'static str, &'static str)]) -> Vec<(&str, &str, &str, &str, &str)> {
+    fn as_refs<'a>(rows: &'a [(String, &'static str, &'static str, &'static str, &'static str)]) -> Vec<(&'a str, &'a str, &'a str, &'a str, &'a str)> {
         rows.iter().map(|r| (r.0.as_str(), r.1, r.2, r.3, r.4)).collect()
     }
 
