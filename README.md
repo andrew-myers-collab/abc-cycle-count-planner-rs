@@ -101,3 +101,7 @@ rank,item,warehouse,annual_value,cum_share,class,base_freq,score,multiplier,freq
 - ABC (Pareto) classification and cycle counting are general inventory practice. No standard applies, so none is cited.
 
 All data in this repository is synthetic.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
